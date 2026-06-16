@@ -1,2 +1,4 @@
 name
 university
+college
+department
